@@ -7,6 +7,6 @@ Applying a list onto a function unrolls the list, so instead of a singular list 
 
 ## Example
 ```
-let procedure = []lambda(st + nd + rd);
+let procedure = lambda(st + nd + rd);
 std::cout << procedure.apply(list(1, 2, 3)) << std::endl; // prints 6
 ```
