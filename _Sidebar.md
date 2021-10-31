@@ -6,7 +6,7 @@
     * [reserve](https://github.com/libletlib/libletlib/wiki/reserve)
     * [slice](https://github.com/libletlib/libletlib/wiki/slice)
 * Macros
-    * [compose](https://github.com/libletlib/libletlib/wiki/construct-with)
+    * [compose](https://github.com/libletlib/libletlib/wiki/compose)
     * [construct/with](https://github.com/libletlib/libletlib/wiki/construct-with)
     * [curry](https://github.com/libletlib/libletlib/wiki/curry)
     * [function/Function](https://github.com/libletlib/libletlib/wiki/function-Function)
