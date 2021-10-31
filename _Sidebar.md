@@ -6,13 +6,15 @@
     * [reserve](https://github.com/libletlib/libletlib/wiki/reserve)
     * [slice](https://github.com/libletlib/libletlib/wiki/slice)
 * Macros
+    * [compose](https://github.com/libletlib/libletlib/wiki/construct-with)
+    * [construct/with](https://github.com/libletlib/libletlib/wiki/construct-with)
     * [curry](https://github.com/libletlib/libletlib/wiki/curry)
     * [function/Function](https://github.com/libletlib/libletlib/wiki/function-Function)
     * [lambda](https://github.com/libletlib/libletlib/wiki/lambda)
-    * [match/with/otherwise](https://github.com/libletlib/libletlib/wiki/match-with-otherwise)
+    * [match/against/otherwise](https://github.com/libletlib/libletlib/wiki/match-against-otherwise)
     * [st/nd/rd](https://github.com/libletlib/libletlib/wiki/st-nd-rd)
     * [subroutine/Subroutine](https://github.com/libletlib/libletlib/wiki/subroutine-Subroutine)
-    * [type/contains/member](https://github.com/libletlib/libletlib/wiki/type-contains-member)
+    * [type/contains/constructor/member](https://github.com/libletlib/libletlib/wiki/type-contains-constructor-member)
 * Built-ins
     * [Category checks](https://github.com/libletlib/libletlib/wiki/Category-checks)
     * [filter](https://github.com/libletlib/libletlib/wiki/filter)
