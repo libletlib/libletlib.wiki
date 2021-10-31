@@ -1,6 +1,6 @@
 ## `type/contains/constructor/member`
 
-Object defining macros
+Call the default constructing method for the object.
 
 ## Example
 
